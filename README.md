@@ -1,6 +1,6 @@
-﻿# ViewPagerwithPagesandAds
+﻿# HorizontalPagerwithComposableandAds
 
-An implementation of View Pager with Compose content and Admob Banner Ad in Android Studio. 
+An implementation of Compose HorizontalPager with Composables and Admob Banner Ad in Android Studio.
 
 
 ### Usage:
