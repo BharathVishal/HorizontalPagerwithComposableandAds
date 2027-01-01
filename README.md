@@ -9,8 +9,7 @@ An implementation of Compose HorizontalPager with Composables and Admob Banner A
 2. Set your Admob application id in AndroidManifest.xml and your banner ad unit id in BannerAd.kt.
 3. Modify the code to suit your needs.
 
-
-
+   
 &nbsp;
 
 ### Preview : 
