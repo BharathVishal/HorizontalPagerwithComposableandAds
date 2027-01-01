@@ -1,6 +1,6 @@
 /**
  *
- * Copyright 2018-2025 Bharath Vishal G.
+ * Copyright 2018-2027 Bharath Vishal G.
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -16,7 +16,7 @@
  *
  **/
 
-package viewpagerwithfragmentsandadmobandroidsample.bharathvishal.com.viewpagerwithfragmentsandadmob
+package viewpagerwithfragmentsandadmobandroidsample.bharathvishal.com.viewpagerwithcomposeandadmob
 
 import android.app.Application
 import com.google.android.material.color.DynamicColors

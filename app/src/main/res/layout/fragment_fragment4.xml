@@ -18,14 +18,14 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/Fragment4"
-    tools:context="viewpagerwithfragmentsandadmobandroidsample.bharathvishal.com.viewpagerwithfragmentsandadmob.Fragment4">
+    tools:context="viewpagerwithfragmentsandadmobandroidsample.bharathvishal.com.viewpagerwithcomposeandadmob.Fragment4">
 
     <!-- TODO: Update blank fragment layout -->
     <TextView
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:gravity="center"
-        android:textSize="25sp"
+        android:textAppearance="?attr/textAppearanceHeadlineMediumEmphasized"
         android:text="@string/fragment_4" />
 
 </FrameLayout>

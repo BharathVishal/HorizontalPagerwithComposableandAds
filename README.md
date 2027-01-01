@@ -5,7 +5,12 @@ An implementation of View Pager with Compose content and Admob Banner Ad in Andr
 
 ### Usage:
 1. Open project and sync gradle.
+<<<<<<< Updated upstream
 2. Modify the code to suit your needs.
+=======
+2. Set your Admob application id in AndroidManifest.xml and your banner ad unit id in BannerAd.kt.
+3. Modify the code to suit your needs.
+>>>>>>> Stashed changes
 
 
 
