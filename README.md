@@ -1,12 +1,11 @@
-﻿# ViewPagerwithFragmentsandAds
+﻿# ViewPagerwithPagesandAds
 
-An implementation of View Pager with Fragments and Admob Banner Ad in Android Studio. 
+An implementation of View Pager with Compose content and Admob Banner Ad in Android Studio. 
 
 
 ### Usage:
 1. Open project and sync gradle.
-2. Add Admob test id in MainActivity.xml and add the Admoblistener in Mainactivity.Xml.
-3. Modify the code to suit your needs.
+2. Modify the code to suit your needs.
 
 
 
