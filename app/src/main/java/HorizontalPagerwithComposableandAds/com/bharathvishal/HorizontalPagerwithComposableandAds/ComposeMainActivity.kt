@@ -16,15 +16,15 @@
  *
  **/
 
-package viewpagerwithfragmentsandadmobandroidsample.bharathvishal.com.viewpagerwithcomposeandadmob
+package HorizontalPagerwithComposableandAds.com.bharathvishal.HorizontalPagerwithComposableandAds
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import com.google.android.gms.ads.MobileAds
-import viewpagerwithfragmentsandadmobandroidsample.bharathvishal.com.viewpagerwithcomposeandadmob.ui.MainScreen
-import viewpagerwithfragmentsandadmobandroidsample.bharathvishal.com.viewpagerwithcomposeandadmob.ui.theme.AppTheme
+import HorizontalPagerwithComposableandAds.com.bharathvishal.HorizontalPagerwithComposableandAds.ui.MainScreen
+import HorizontalPagerwithComposableandAds.com.bharathvishal.HorizontalPagerwithComposableandAds.ui.theme.AppTheme
 
 /**
  * Created by bharathvishal on 20/01/18.

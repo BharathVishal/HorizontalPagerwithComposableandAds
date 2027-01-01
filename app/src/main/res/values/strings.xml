@@ -1,9 +1,9 @@
 <resources>
-    <string name="app_name">View Pager with Fragments and Admob</string>
+    <string name="app_name">Horizontal Pager with Composable and Ads</string>
 
-    <string name="fragment_1">Fragment 1</string>
-    <string name="fragment_2">Fragment 2</string>
-    <string name="fragment_3">Fragment 3</string>
-    <string name="fragment_4">Fragment 4</string>
-    <string name="fragment_5">Fragment 5</string>
+    <string name="fragment_1">Page 1</string>
+    <string name="fragment_2">Page 2</string>
+    <string name="fragment_3">Page 3</string>
+    <string name="fragment_4">Page 4</string>
+    <string name="fragment_5">Page 5</string>
 </resources>

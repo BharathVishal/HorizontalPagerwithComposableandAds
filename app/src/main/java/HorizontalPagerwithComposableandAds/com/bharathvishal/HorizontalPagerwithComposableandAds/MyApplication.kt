@@ -16,11 +16,16 @@
  *
  **/
 
-package viewpagerwithfragmentsandadmobandroidsample.bharathvishal.com.viewpagerwithcomposeandadmob
+package HorizontalPagerwithComposableandAds.com.bharathvishal.HorizontalPagerwithComposableandAds
 
-/**
- * Created by bharathvishal on 20/01/18.
- */
-internal object Constants {
-    const val VIEWPAGER_COUNT = 5
+import android.app.Application
+import com.google.android.material.color.DynamicColors
+
+class MyApplication : Application() {
+    override fun onCreate() {
+        super.onCreate()
+
+        //For dynamic theming on Android 12 and above
+        DynamicColors.applyToActivitiesIfAvailable(this)
+    }
 }

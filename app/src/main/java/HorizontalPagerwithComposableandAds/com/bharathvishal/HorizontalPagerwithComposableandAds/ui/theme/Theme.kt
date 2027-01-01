@@ -16,7 +16,7 @@
  *
  **/
 
-package viewpagerwithfragmentsandadmobandroidsample.bharathvishal.com.viewpagerwithcomposeandadmob.ui.theme
+package HorizontalPagerwithComposableandAds.com.bharathvishal.HorizontalPagerwithComposableandAds.ui.theme
 
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme

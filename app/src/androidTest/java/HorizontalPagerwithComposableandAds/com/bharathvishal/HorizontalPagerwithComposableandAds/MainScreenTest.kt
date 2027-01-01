@@ -1,4 +1,4 @@
-package viewpagerwithfragmentsandadmobandroidsample.bharathvishal.com.viewpagerwithcomposeandadmob
+package HorizontalPagerwithComposableandAds.com.bharathvishal.HorizontalPagerwithComposableandAds
 
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsSelected

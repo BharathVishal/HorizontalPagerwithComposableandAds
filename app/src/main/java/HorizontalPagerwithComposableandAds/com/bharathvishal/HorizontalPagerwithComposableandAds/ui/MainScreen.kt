@@ -16,7 +16,7 @@
  *
  **/
 
-package viewpagerwithfragmentsandadmobandroidsample.bharathvishal.com.viewpagerwithcomposeandadmob.ui
+package HorizontalPagerwithComposableandAds.com.bharathvishal.HorizontalPagerwithComposableandAds.ui
 
 import android.content.res.Configuration
 import androidx.annotation.StringRes
@@ -46,13 +46,13 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.launch
-import viewpagerwithfragmentsandadmobandroidsample.bharathvishal.com.viewpagerwithcomposeandadmob.R
-import viewpagerwithfragmentsandadmobandroidsample.bharathvishal.com.viewpagerwithcomposeandadmob.ui.theme.AppTheme
-import viewpagerwithfragmentsandadmobandroidsample.bharathvishal.com.viewpagerwithcomposeandadmob.ui.theme.Page1Background
-import viewpagerwithfragmentsandadmobandroidsample.bharathvishal.com.viewpagerwithcomposeandadmob.ui.theme.Page2Background
-import viewpagerwithfragmentsandadmobandroidsample.bharathvishal.com.viewpagerwithcomposeandadmob.ui.theme.Page3Background
-import viewpagerwithfragmentsandadmobandroidsample.bharathvishal.com.viewpagerwithcomposeandadmob.ui.theme.Page4Background
-import viewpagerwithfragmentsandadmobandroidsample.bharathvishal.com.viewpagerwithcomposeandadmob.ui.theme.Page5Background
+import HorizontalPagerwithComposableandAds.com.bharathvishal.HorizontalPagerwithComposableandAds.R
+import HorizontalPagerwithComposableandAds.com.bharathvishal.HorizontalPagerwithComposableandAds.ui.theme.AppTheme
+import HorizontalPagerwithComposableandAds.com.bharathvishal.HorizontalPagerwithComposableandAds.ui.theme.Page1Background
+import HorizontalPagerwithComposableandAds.com.bharathvishal.HorizontalPagerwithComposableandAds.ui.theme.Page2Background
+import HorizontalPagerwithComposableandAds.com.bharathvishal.HorizontalPagerwithComposableandAds.ui.theme.Page3Background
+import HorizontalPagerwithComposableandAds.com.bharathvishal.HorizontalPagerwithComposableandAds.ui.theme.Page4Background
+import HorizontalPagerwithComposableandAds.com.bharathvishal.HorizontalPagerwithComposableandAds.ui.theme.Page5Background
 
 /** The pages shown in the pager, in tab order. */
 private enum class PagerPage(@param:StringRes val title: Int, val background: Color) {

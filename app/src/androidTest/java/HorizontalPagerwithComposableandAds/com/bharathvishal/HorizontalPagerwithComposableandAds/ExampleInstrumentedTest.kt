@@ -1,4 +1,4 @@
-package viewpagerwithfragmentsandadmobandroidsample.bharathvishal.com.viewpagerwithcomposeandadmob
+package HorizontalPagerwithComposableandAds.com.bharathvishal.HorizontalPagerwithComposableandAds
 
 import androidx.test.InstrumentationRegistry
 import androidx.test.runner.AndroidJUnit4

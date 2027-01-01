@@ -25,5 +25,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "ViewPagerwithFragmentsandAds"
+rootProject.name = "HorizontalPagerwithComposableandAds"
 include(":app")

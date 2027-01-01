@@ -1,4 +1,4 @@
-package viewpagerwithfragmentsandadmobandroidsample.bharathvishal.com.viewpagerwithcomposeandadmob
+package HorizontalPagerwithComposableandAds.com.bharathvishal.HorizontalPagerwithComposableandAds
 
 import org.junit.Assert.assertEquals
 import org.junit.Test

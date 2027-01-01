@@ -6,14 +6,14 @@ plugins {
 }
 
 extensions.configure<ApplicationExtension> {
-    namespace="viewpagerwithfragmentsandadmobandroidsample.bharathvishal.com.viewpagerwithcomposeandadmob"
+    namespace="HorizontalPagerwithComposableandAds.com.bharathvishal.HorizontalPagerwithComposableandAds"
     compileSdk {
         version = release(37) {
             minorApiLevel = 2
         }
     }
     defaultConfig {
-        applicationId ="viewpagerwithfragmentsandadmobandroidsample.bharathvishal.com.viewpagerwithfragmentsandadmob"
+        applicationId ="HorizontalPagerwithComposableandAds.com.bharathvishal.HorizontalPagerwithComposableandAds"
         vectorDrawables {
             useSupportLibrary = true
         }
