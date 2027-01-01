@@ -5,15 +5,11 @@ An implementation of Compose HorizontalPager with Composables and Admob Banner A
 
 ### Usage:
 1. Open project and sync gradle.
-<<<<<<< Updated upstream
 2. Modify the code to suit your needs.
-=======
 2. Set your Admob application id in AndroidManifest.xml and your banner ad unit id in BannerAd.kt.
 3. Modify the code to suit your needs.
->>>>>>> Stashed changes
 
-
-
+   
 &nbsp;
 
 ### Preview : 
@@ -37,7 +33,7 @@ Min SDK : 24 | Target SDK : 37 | Gradle : 9.6.0 | Kotlin | Jetpack Compose
 
 
 ### Android Studio Version : 
-Android Studio Rabbit 3 | 2026.2.3
+Android Studio Rabbit 3 | 2026.2.3 Patch 1
 
 
 
@@ -58,6 +54,6 @@ Android is a trademark of Google LLC.
 &nbsp;
 
 
-© 2018-2026. Developed by Bharath Vishal G (https://github.com/BharathVishal).
+© 2018-2027. Developed by Bharath Vishal G (https://github.com/BharathVishal).
 Thank you. :slightly_smiling_face:
 
